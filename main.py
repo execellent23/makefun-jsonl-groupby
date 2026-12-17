@@ -2,6 +2,7 @@ import os
 import re
 import sys
 
+# Only status exactly "ok" counts; the amount is exact decimal text.
 _pat = re.compile(rb'\{"category":"([^"]+)","status":"ok","amount":([0-9]+(?:\.[0-9]{1,2})?)\}')
 
 
